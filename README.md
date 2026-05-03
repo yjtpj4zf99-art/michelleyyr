@@ -5,8 +5,10 @@
 **Prerequisites:**  Node.js
 
 
-1. Install dependencies:
+1. Download the Zip File of this project.
+2. Decompress the file and open on VScode.
+3. Install dependencies on your CLI by typing:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+5. Run the app:
    `npm run dev`
+6. Opne your browser and type http://localhost:3000/
